@@ -858,17 +858,17 @@ Creating or obtaining a memory attribution token {#creating-or-obtaining-a-memor
       <dl class="switch">
         : "iframe"
         :: Return a new {{MemoryAttributionContainer}} whose:
-            - {{MemoryAttributionContainer/id}} is |container element|'s <{element/id}> attribute,
+            - {{MemoryAttributionContainer/id}} is |container element|'s <{global/id}> attribute,
             - {{MemoryAttributionContainer/src}} is |container element|'s <{iframe/src}> attribute,
 
         : "frame"
         :: Return a new {{MemoryAttributionContainer}} whose:
-            - {{MemoryAttributionContainer/id}} is |container element|'s <{element/id}> attribute,
+            - {{MemoryAttributionContainer/id}} is |container element|'s <{global/id}> attribute,
             - {{MemoryAttributionContainer/src}} is |container element|'s <{frame/src}> attribute,
 
         : "object"
         :: Return a new {{MemoryAttributionContainer}} whose:
-            - {{MemoryAttributionContainer/id}} is |container element|'s <{element/id}> attribute,
+            - {{MemoryAttributionContainer/id}} is |container element|'s <{global/id}> attribute,
             - {{MemoryAttributionContainer/src}} is |container element|'s <{object/data}> attribute,
       </dl>
 </div>
