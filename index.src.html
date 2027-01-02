@@ -786,7 +786,7 @@ Converting an intermediate memory measurement to the result {#converting-an-inte
 <div algorithm>
   To <dfn lt="creating a new memory breakdown entry|create a new memory breakdown entry">create a new memory breakdown entry</dfn>
   given an [=intermediate memory breakdown entry=]  |intermediate entry|:
-  1. Let |attribution| a new [=list=].
+  1. Let |attribution| be a new [=list=].
   1. [=set/For each=] [=JavaScript realm=] |realm| in |intermediate entry|'s [=intermediate memory breakdown entry/realms=]:
       1. Let |attribution entry| be the result of [=creating a new memory attribution=] given |realm|.
       1. [=list/Append=] |attribution entry| to |attribution|.
